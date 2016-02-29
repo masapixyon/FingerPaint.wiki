@@ -1,4 +1,4 @@
-Welcome to the FingerPaint wiki!
+#スクリーンショット
 
 ・スタート画面
 
@@ -24,7 +24,5 @@ Welcome to the FingerPaint wiki!
 
 
 おまけ！（偉人の方,本当にすいません）
-
-<img src="https://github.com/masapixyon/FingerPaint/wiki/images/FP-image-1.png" width="300px">
 
 <img src="https://github.com/masapixyon/FingerPaint/wiki/images/FP-image-2.png" width="300px">
